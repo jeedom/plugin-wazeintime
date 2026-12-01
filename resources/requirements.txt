@@ -1,2 +1,2 @@
 jeedomdaemon~=2.0.0
-pywaze==1.2.5
+pywaze==1.2.6
